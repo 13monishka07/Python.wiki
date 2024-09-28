@@ -133,11 +133,13 @@ Variables are just containers to store some value. There is no need to declare v
 ## Data types in python
 In python data types are consider as classes and variables are instance and objects of these classes.
 
-**if you wanted to check the data type of the variable:**
+**if you wanted to check the data type of the variable:** we will use **type()** function
 * **var_1=3**
 * **print(type(var_1))**
+
 `<class,'int'>`
 
+"---------------------------------------------------------------------------------------------------------------------------------------------"
 * **var_2=123456789876543212345678987654321**
 * **var_3=1.2345678**
 * **var_4="Monishka sharma"**
@@ -146,6 +148,7 @@ In python data types are consider as classes and variables are instance and obje
 * **print(var_4)**
 
 **output:**
+
 `123456789876543212345678987654321`
 
 `1.2345678`
@@ -153,8 +156,28 @@ In python data types are consider as classes and variables are instance and obje
 `Monishka sharma`
 
 **if you wanted to print the any character of the string:**
+
 **print(var_4[5])**
+
 `s`
+
+"-------------------------------------------------------------------------------------------------------------------------------------------------"
+
+* **name_1="Monishka"**
+* **name_2="sharma"**
+* **a=1**
+* **print(name_1 + " " + name_2)**
+* **Print(name_1 +a)** -> this will give type error bcoz a is integer value.
+
+**output:**
+
+`Monishka sharma`
+
+`type error`
+
+
+***
+
 
 
 

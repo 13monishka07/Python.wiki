@@ -15,7 +15,7 @@
 * **print("Hello Monishka) ->** you will get syntax error message
 * **print() ->** blank line
 
-**Exercise 1: In this you have been used 3 print function for printing 3 lines on the console.**
+**Exercise 1: In this you are using 3 print function for printing 3 lines on the console.**
 * **print("First Program - python print function")**
 * **print("it is declared like this:")**
 * **print("print('what to print')")**
@@ -48,13 +48,13 @@
 ***
 
 # input() function in python
-To take input from the user we will use input() function.
+To take input from the user we will use input() function. by default whatever we enter in the input() function, it is consider as string value.
 
 **syntax :** input("_prompt")
 
 prompt-> is just a message that will display on the console screen before taking the input from the user.
 
-* ** input("What is your name?")**
+* **input("What is your name?")**
 > what is your name?**Monishka** (user needs to be typed here on the console...)
 
 * **print("Hello" + " " input("What is your name?"))**
@@ -64,5 +64,75 @@ prompt-> is just a message that will display on the console screen before taking
 > Hello Monishka [first print function call input() function then input() function result will concatenate with string.]
 
 ***
+
+# Variables in python
+
+Variables are just containers to store some value. There is no need to declare variable in python before it use.
+
+* **name=input("What is your name?")**
+* **print(name)**
+* **length=len(name)**
+* **print(length)**
+
+> What is your name?**Monishka** (user needs to be enter name then it will store in "name" variable)
+
+> Monishka
+
+> 8 
+
+* **a=1**
+* **b="Monishka"**
+* **print(a)**
+* **print(b)**
+* **print(a + b)** -> it will throw Type error bcoz "a" is integer value and "b" is String value so we can't concatenate.
+
+> 1
+
+> Monishka
+
+
+***
+
+
+### Swap two Nos.
+* **a=input("enter the value of a = ")**
+* **b=input("enter the value of b = ")**
+* **temp=a**
+* **a=b**
+* **b=temp**
+* **print("a = " + a)**
+* **print("b = " + b)**
+
+`output:`
+
+> enter the value of a = 3
+
+> enter the value of b = 1
+
+> a = 1
+
+> b = 3
+
+
+***
+
+
+### Variable naming rules:
+
+* variable name should be meaning full.
+* variable name consist of A-Z, a-z, 0-9, _.
+* variable name must start with either letters or _.
+* **camal case:** every word other than the first word will start from capital letter. **eg**- myName
+* **pascal case:** every word start with capital letter. **eg**- MyName
+* **snake case:** each word separated with the underscore(_). **eg**- my_name
+
+
+***
+
+
+## Data types in python
+In python data types are consider as classes
+
+
 
 

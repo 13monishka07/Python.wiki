@@ -176,6 +176,47 @@ In python data types are consider as classes and variables are instance and obje
 `type error`
 
 
+**if you wanted to print word with quotes...** -> you have to be use back slash before that quote.
+
+* **var="Monishka\'s \"Cloud Engineer\""**
+* **print(var)**
+
+**output:**
+
+`Monishka's "Cloud Engineer"`
+
+"--------------------------------------------------------------------------------------------------------------------------------"
+` **Note:** \n is used to print data in new line`
+
+* **var="Monishka\'s \n \"Cloud Engineer\""**
+* **print(var)**
+* **print(5*var)** -> print 5 times 
+
+**output:**
+
+`Monishka's`
+
+  `"cloud Engineer"`
+
+`Monishka's`
+
+  `"cloud Engineer"`
+`Monishka's`
+
+  `"cloud Engineer"`
+`Monishka's`
+
+  `"cloud Engineer"`
+`Monishka's`
+
+  `"cloud Engineer"`
+`Monishka's`
+
+  `"cloud Engineer"`
+
+
+
+
 ***
 
 

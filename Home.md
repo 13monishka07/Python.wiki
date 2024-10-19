@@ -219,8 +219,30 @@ In python data types are consider as classes and variables are instance and obje
 
 ***
 
+## Type Casting and Type Conversion
+If you want to change one datatype to another datatype.
 
+**Integer**
+* x = int(1)   ->  x will be 1
+* y = int(2.8) -> y will be 2
+* z = int("3") -> z will be 3
 
+**Float**
+* x = float(1)     -> x will be 1.0
+* y = float(2.8)   -> y will be 2.8
+* z = float("3")   -> z will be 3.0
+* w = float("4.2") -> w will be 4.2
+
+**String**
+* x = str("s1") -> x will be 's1'
+* y = str(2)    -> y will be '2'
+* z = str(3.0)  -> z will be '3.0'
+
+**len() ->** length function is used to calculate the length of the string.
+
+* **print(len(12345))** 
+
+`type error`
 
 
 
